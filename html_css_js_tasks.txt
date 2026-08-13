@@ -1,0 +1,15 @@
+Lets get one thing clear.
+
+Html defines the base stucture of the website, like a skeleton defines the base structure of a body.
+HTML only defines the what content does the website contain, it displays it in the sequence 
+they are written in if CSS is not used.
+
+CSS lets us format the content so it looks pretty and is easy to use for the user. 
+For example, we can use CSS to make the navigation bar always be on top of the 
+page for easy navigation and align multiple different divs in center or in a single line.
+
+now when we need to animate the website and bring funcionality to the page, JS comes to play
+e.g hiding the nav bar when its not being used, a search-bar functionality etc
+
+JS and CSS also help to make the website content dynamic so the content can be edited on the web 
+without mingling with the code everytime a change is needed.
