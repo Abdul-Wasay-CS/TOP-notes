@@ -1,0 +1,23 @@
+                    Source Reference: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
+
+<meta>:     Represents metadata about the page like topic, keywords, or relevant searches. Improves visibilty to search engines
+<aside>:    Mainly used as sidebars or callouts.
+<header>:   Introductory text or elements.
+<main>:     Contains main content for topic.
+<nav>:      For navigation bars. Convention is to use lists for links and use css to fix formatting.
+<figure>:   The figure, its caption, and its contents are referenced as a single unit.
+<abbr>:     Uses title attribute to show the full form when hovered upon.
+<code>:     For Monospace code thingy font.
+<em>:       Ephasis on a word. Sematics tag, works same as <b> tag in funcionality.
+<q>:        Short inline quote.
+<span>:     To format a portion inline. 
+<audio>:    Embed audio.
+<area>:     Defines an area inside an image map that essentially acts as a link.
+<map>:      An image which will contain multiple links on its surface using <area> tag.
+
+========================================================== Non-important======================================================================
+<base>:     Serves as the main link, each link will automatically have base link as prefix. Relavtively new tag.
+            Isnt used that frequently but may face it in some codebases. Better to skip in early projects to keep simplicity.
+<cite>:     duh.
+<small>:    Sidenotes, makes the font-size smaller relative to main font-size.
+<var>:      To represent mathematical variables. Funcionality makes the text bold and italized.
