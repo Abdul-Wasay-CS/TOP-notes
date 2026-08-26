@@ -1,0 +1,8 @@
+Vscode shortcut = ! + tab
+
+Order of boilerplate:
+
+<!DOCTYPE HTML>:    Tells the browser that this is a html doc
+<html>:             Root element
+<head>:             Contains meta data about the page, must not contain content to be displayed.
+<title>:            Inside head , the name of the page that appears on the tab bar.
