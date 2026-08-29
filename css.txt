@@ -1,0 +1,24 @@
+Class selectors won’t work if the class name begins with a number.
+
+Just like class selectors, ID selectors can’t start with a number.
+
+To add multiple classes to a single element as a space-separated list, such as:
+class="alert-text severe-alert".
+
+To make the padding and border be part of the defined height and width of the 
+element use "box-sizing: border-box;" in the * element.
+
+Also margin collapse into each other. So when two adjacent 
+elements have a margin of X px and Y px respectively , the 
+margin between the elements will be the largest margin of the two.
+E.g: first element is p1 and second element is p2. 
+When p1 has margin set to 60px
+and p2 has margin set to 60px as well, the gap between the two elements 
+will be 60px.
+
+In the case when p1 has margin set to 80px
+and p2 has margin set to 50px, the gap between p1 and p2 will be 80px.
+
+Another important thing to consider is that this margin collapsing only occurs on the 
+side which has multiple element margins in the same area. so in this example, only margin top collapses 
+and all other margin of p2 stay at 50px. 
